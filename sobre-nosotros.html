@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | Nexus Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-blue-700 tracking-tight">NEXUS<span class="text-gray-800">SOLUTIONS</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium">Inicio</a>
+                    <a href="servicios.html" class="text-gray-600 hover:text-blue-600 font-medium">Servicios</a>
+                    <a href="testimonios.html" class="text-gray-600 hover:text-blue-600 font-medium">Testimonios</a>
+                    <a href="contacto.html" class="bg-blue-600 text-white px-6 py-2 rounded-full font-medium hover:bg-blue-700 transition">Contactar</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 py-4 space-y-4">
+            <a href="index.html" class="block text-gray-600 font-medium">Inicio</a>
+            <a href="servicios.html" class="block text-gray-600 font-medium">Servicios</a>
+            <a href="testimonios.html" class="block text-gray-600 font-medium">Testimonios</a>
+            <a href="contacto.html" class="block text-blue-600 font-bold">Contactar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-48 md:pb-32 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-6">Sobre Nexus Solutions</h1>
+            <p class="text-lg md:text-xl text-blue-50 opacity-90 max-w-2xl mx-auto">Líderes en innovación y soluciones tecnológicas desde 2008</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Nuestra Historia</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Fundada en 2008, Nexus Solutions nació de la visión de ayudar a las empresas a transformar digitalmente sus operaciones. Durante más de 15 años, hemos trabajado con cientos de clientes, desde startups hasta corporaciones multinacionales.
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Nuestro equipo de expertos en consultoría, desarrollo de software y ciberseguridad ha impulsado la transformación digital de innumerables negocios, generando un impacto positivo en sus operaciones y rentabilidad.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Hoy somos reconocidos como líderes de industria en soluciones tecnológicas innovadoras y consultoría estratégica en la región.
+                    </p>
+                </div>
+                <div class="relative">
+                    <div class="w-full bg-blue-400 rounded-2xl mix-blend-multiply filter blur-2xl opacity-20 animate-blob absolute h-96"></div>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Equipo Nexus" class="rounded-2xl shadow-2xl relative z-10" onerror="this.src='https://via.placeholder.com/600x400?text=Nexus+Team'">
+                </div>
+            </div>
+
+            <!-- Valores -->
+            <div class="bg-gray-100 rounded-2xl p-12 mb-24">
+                <h2 class="text-3xl font-bold text-center mb-16">Nuestros Valores</h2>
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-lightbulb text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Innovación</h3>
+                        <p class="text-gray-600 text-sm">Buscamos constantemente nuevas formas de resolver problemas complejos.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-handshake text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Integridad</h3>
+                        <p class="text-gray-600 text-sm">Actuamos con honestidad y transparencia en todas nuestras relaciones.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-fire text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Excelencia</h3>
+                        <p class="text-gray-600 text-sm">Nos comprometemos a entregar resultados de la más alta calidad.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-people-group text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-lg mb-2">Colaboración</h3>
+                        <p class="text-gray-600 text-sm">Creemos en el poder del trabajo en equipo y el crecimiento conjunto.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Equipo -->
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center">Nuestro Equipo Directivo</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Director" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover" onerror="this.src='https://via.placeholder.com/200x200?text=Director'">
+                        <h3 class="text-xl font-bold mb-2">Carlos Martínez</h3>
+                        <p class="text-blue-600 font-semibold mb-4">Fundador & CEO</p>
+                        <p class="text-gray-600 text-sm">Líder visionario con 20 años de experiencia en tecnología y consultoría empresarial.</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="CTO" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover" onerror="this.src='https://via.placeholder.com/200x200?text=CTO'">
+                        <h3 class="text-xl font-bold mb-2">Sofia Rodríguez</h3>
+                        <p class="text-blue-600 font-semibold mb-4">CTO (Chief Technology Officer)</p>
+                        <p class="text-gray-600 text-sm">Experta en arquitectura cloud y transformación digital con 15 años de trayectoria.</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="COO" class="w-48 h-48 rounded-full mx-auto mb-4 object-cover" onerror="this.src='https://via.placeholder.com/200x200?text=COO'">
+                        <h3 class="text-xl font-bold mb-2">Roberto García</h3>
+                        <p class="text-blue-600 font-semibold mb-4">COO (Chief Operating Officer)</p>
+                        <p class="text-gray-600 text-sm">Especialista en gestión operativa y excelencia de procesos con 18 años de experiencia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">¿Listo para trabajar con nosotros?</h2>
+            <p class="text-lg text-blue-50 mb-8 max-w-2xl mx-auto">Contáctanos hoy y descubre cómo podemos transformar tu negocio</p>
+            <a href="contacto.html" class="btn-primary bg-white text-blue-700 px-8 py-4 rounded-lg font-bold inline-block">Solicitar Consulta</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <span class="text-2xl font-bold text-blue-400">NEXUS</span>
+                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
+                        Líderes en consultoría y soluciones tecnológicas para la era digital. Impulsando el crecimiento corporativo desde 2008.
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Empresa</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li><a href="sobre-nosotros.html" class="hover:text-blue-400 transition">Sobre Nosotros</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Nuestro Equipo</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Casos de Éxito</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Carreras</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Legal</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-blue-400 transition">Términos de Servicio</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Política de Privacidad</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Cookies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Newsletter</h5>
+                    <p class="text-gray-400 text-sm mb-4">Suscríbase para recibir insights de mercado.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Email" class="bg-gray-800 border-none rounded-l-lg px-4 py-2 w-full focus:ring-1 focus:ring-blue-500 outline-none">
+                        <button class="bg-blue-600 px-4 py-2 rounded-r-lg hover:bg-blue-700 transition">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-xs">
+                <p>&copy; 2025 Nexus Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica del Menú Móvil
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

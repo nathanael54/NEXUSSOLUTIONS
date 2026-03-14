@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Nexus Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-blue-700 tracking-tight">NEXUS<span class="text-gray-800">SOLUTIONS</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium">Inicio</a>
+                    <a href="servicios.html" class="text-gray-600 hover:text-blue-600 font-medium">Servicios</a>
+                    <a href="testimonios.html" class="text-gray-600 hover:text-blue-600 font-medium">Testimonios</a>
+                    <a href="contacto.html" class="bg-blue-600 text-white px-6 py-2 rounded-full font-medium hover:bg-blue-700 transition">Contactar</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-4 py-4 space-y-4">
+            <a href="index.html" class="block text-gray-600 font-medium">Inicio</a>
+            <a href="servicios.html" class="block text-gray-600 font-medium">Servicios</a>
+            <a href="testimonios.html" class="block text-gray-600 font-medium">Testimonios</a>
+            <a href="contacto.html" class="block text-blue-600 font-bold">Contactar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-48 md:pb-32 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-6">Servicios Especializados</h1>
+            <p class="text-lg md:text-xl text-blue-50 opacity-90 max-w-2xl mx-auto">Soluciones diseñadas para optimizar cada faceta de su modelo de negocio</p>
+        </div>
+    </section>
+
+    <!-- Servicios Detallados -->
+    <section id="servicios" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm mb-2">Nuestras Soluciones</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Servicios Especializados</h3>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto text-lg">Ofrecemos un abanico de servicios diseñados para optimizar cada faceta de su modelo de negocio.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Servicio 1 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-chart-line text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Consultoría Estratégica</h4>
+                    <p class="text-gray-600 leading-relaxed mb-6">Análisis profundo de mercado y optimización de procesos internos para maximizar la rentabilidad.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Auditoría de procesos</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Planificación financiera</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Análisis competitivo</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Roadmap estratégico</li>
+                    </ul>
+                    <a href="contacto.html" class="text-blue-600 font-semibold inline-flex items-center hover:underline">Saber más <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-laptop-code text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Transformación Digital</h4>
+                    <p class="text-gray-600 leading-relaxed mb-6">Desarrollo de ecosistemas digitales personalizados, desde apps hasta software empresarial a medida.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Cloud Computing</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Integración de IA</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Desarrollo de aplicaciones</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Automatización</li>
+                    </ul>
+                    <a href="contacto.html" class="text-blue-600 font-semibold inline-flex items-center hover:underline">Saber más <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="service-card bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-shield-halved text-blue-600 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Ciberseguridad</h4>
+                    <p class="text-gray-600 leading-relaxed mb-6">Protección integral de sus activos digitales y datos críticos contra amenazas modernas.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Pentesting avanzado</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Recuperación ante desastres</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Cumplimiento normativo</li>
+                        <li class="flex items-center text-sm text-gray-500"><i class="fa-solid fa-check text-green-500 mr-2"></i> Monitoreo 24/7</li>
+                    </ul>
+                    <a href="contacto.html" class="text-blue-600 font-semibold inline-flex items-center hover:underline">Saber más <i class="fa-solid fa-arrow-right ml-2 text-sm"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <span class="text-2xl font-bold text-blue-400">NEXUS</span>
+                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
+                        Líderes en consultoría y soluciones tecnológicas para la era digital. Impulsando el crecimiento corporativo desde 2008.
+                    </p>
+                    <div class="flex space-x-4 mt-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Empresa</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li><a href="sobre-nosotros.html" class="hover:text-blue-400 transition">Sobre Nosotros</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Nuestro Equipo</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Casos de Éxito</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Carreras</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Legal</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-blue-400 transition">Términos de Servicio</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Política de Privacidad</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Cookies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6">Newsletter</h5>
+                    <p class="text-gray-400 text-sm mb-4">Suscríbase para recibir insights de mercado.</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Email" class="bg-gray-800 border-none rounded-l-lg px-4 py-2 w-full focus:ring-1 focus:ring-blue-500 outline-none">
+                        <button class="bg-blue-600 px-4 py-2 rounded-r-lg hover:bg-blue-700 transition">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-xs">
+                <p>&copy; 2025 Nexus Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica del Menú Móvil
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
